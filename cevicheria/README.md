@@ -1,17 +1,24 @@
-# Marea Azul — Demo de cevichería FoodPixel
+# Marea Azul — Cevichería demo de FoodPixel
 
-Segunda plantilla demostrativa de FoodPixel. Landing page para una cevichería con identidad marina, azul profundo, turquesa y tonos arena.
+Segunda plantilla gastronómica de FoodPixel. Sitio de presentación premium para una cevichería peruana.
 
-## Vista previa prevista
-Se sirve desde la carpeta `/cevicheria/` del proyecto FoodPixel si el despliegue de Cloudflare Workers publica los archivos estáticos del repositorio.
+## Archivos
+- `index.html`: contenido, estructura, metadatos y carta.
+- `styles.css`: identidad visual, responsive y accesibilidad.
+- `script.js`: menú móvil, accesibilidad del menú y año automático.
 
-## Contenido
-- `index.html`: estructura, carta y datos de demostración.
-- `styles.css`: diseño adaptable y accesibilidad.
-- `script.js`: menú móvil, cierre con Escape, año y aviso para contacto de demostración.
+## Diseño
+Paleta inspirada en el litoral peruano: verde océano, arena, espuma y acentos cobre. La experiencia prioriza fotografía gastronómica, jerarquía editorial y navegación sencilla en móvil.
 
-## Antes de entregar
-Sustituir nombre, marca, fotos, platos, precios, dirección, horarios y contacto por datos confirmados y autorizados por el negocio.
+## Fotografías
+Las imágenes son ilustrativas y provienen de páginas de terceros. No representan un local real ni implican afiliación. Antes de un uso comercial, confirmar permisos/licencias y reemplazarlas por fotografías propias o autorizadas del restaurante.
 
-## Aviso
-Marea Azul es ficticio. Los productos, precios, dirección y horarios son referenciales. Las fotografías son ilustrativas y no garantizan representar los platos descritos.
+## Antes de entregar a un cliente
+1. Confirmar nombre, marca, carta, precios y descripciones con el propietario.
+2. Reemplazar dirección y horarios ficticios por información verificada.
+3. Configurar el número de WhatsApp real y probar los enlaces de pedido/reserva.
+4. Sustituir fotografías por material propio o con licencia comercial adecuada.
+5. Probar en móvil y escritorio y revisar carga, enlaces y accesibilidad.
+
+## Aviso de demostración
+Marea Azul es ficticio. Productos, precios, dirección y horarios son datos de muestra. El botón de contacto no crea reservas reales hasta configurar el canal del negocio.
