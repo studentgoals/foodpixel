@@ -1,12 +1,28 @@
-const toggle=document.querySelector(".menu-toggle");
-const nav=document.querySelector("#main-nav");
-if(toggle&&nav){
- const closeMenu=()=>{nav.classList.remove("open");toggle.setAttribute("aria-expanded","false");toggle.setAttribute("aria-label","Abrir menú");};
- toggle.addEventListener("click",()=>{const open=nav.classList.toggle("open");toggle.setAttribute("aria-expanded",String(open));toggle.setAttribute("aria-label",open?"Cerrar menú":"Abrir menú");});
- nav.querySelectorAll("a").forEach(link=>link.addEventListener("click",closeMenu));
- document.addEventListener("keydown",event=>{if(event.key==="Escape"){closeMenu();toggle.focus();}});
+// Marea Azul — interacciones de la demo FoodPixel
+const menuButton=document.querySelector(".toggle");
+const nav=document.querySelector("#site-nav");
+if(menuButton&&nav){
+ menuButton.addEventListener("click",()=>{
+  const isOpen=nav.classList.toggle("open");
+  menuButton.setAttribute("aria-expanded",String(isOpen));
+  menuButton.setAttribute("aria-label",isOpen?"Cerrar menú":"Abrir menú");
+  menuButton.textContent=isOpen?"×":"☰";
+ });
+ nav.querySelectorAll("a").forEach(link=>link.addEventListener("click",()=>{
+  nav.classList.remove("open");menuButton.setAttribute("aria-expanded","false");
+  menuButton.setAttribute("aria-label","Abrir menú");menuButton.textContent="☰";
+ }));
+ document.addEventListener("keydown",event=>{
+  if(event.key==="Escape"&&nav.classList.contains("open")){
+   nav.classList.remove("open");menuButton.setAttribute("aria-expanded","false");
+   menuButton.setAttribute("aria-label","Abrir menú");menuButton.textContent="☰";menuButton.focus();
+  }
+ });
 }
-const year=document.querySelector("#year");
-if(year)year.textContent=new Date().getFullYear();
-const contact=document.querySelector("#contact-button");
-if(contact){contact.addEventListener("click",event=>{event.preventDefault();alert("Esta es una demostración de FoodPixel. Para activar reservas y pedidos, configura el WhatsApp real del restaurante.");});}
+const whatsappLink=document.querySelector("#whatsapp");
+if(whatsappLink){
+ const message=encodeURIComponent("Hola, quisiera hacer un pedido en Marea Azul.");
+ whatsappLink.href=`https://wa.me/?text=${message}`;
+ whatsappLink.target="_blank";whatsappLink.rel="noopener noreferrer";
+}
+const year=document.querySelector("#year");if(year)year.textContent=new Date().getFullYear();
