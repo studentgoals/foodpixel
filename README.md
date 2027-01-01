@@ -10,6 +10,14 @@ https://foodpixel.studentgoals.workers.dev
 - `styles.css`: identidad visual, diseño adaptable y estados de accesibilidad.
 - `script.js`: menú móvil, cierre con Escape, WhatsApp y año automático.
 
+## Fotografías de demostración
+Las imágenes son ilustrativas, no son fotografías de Brasa 21 ni de un cliente real. Se seleccionaron fotografías gratuitas publicadas bajo la licencia Unsplash:
+- [Antoine Pouligny — pollos asándose en una rotisserie](https://unsplash.com/photos/chickens-rotating-and-roasting-over-open-flames-WsGjb9FWUyE)
+- [Zayed Ahmed Zadu — pollo asado con arroz y salsa](https://unsplash.com/photos/roasted-chicken-with-rice-onions-and-sauce-6ID-kmblFfE)
+- [Joseph Sung — interior de restaurante](https://unsplash.com/photos/restaurant-dining-room-with-tables-and-chairs-4OcwZ7SwsJI)
+
+Licencia: https://unsplash.com/license
+
 ## Antes de entregar a un negocio real
 1. Sustituir nombre, logotipo, textos y fotografías por los materiales autorizados del negocio.
 2. Confirmar productos, precios, promociones y disponibilidad con el propietario.
